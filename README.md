@@ -65,7 +65,7 @@ pip install -r requirements.txt
 Full training logs, per-class reports, and ablation outputs are available in `Care2ClaimLLM-ZA.ipynb` and the accompanying paper.
 
 <p align="center">
-  <img src="care2claim_results_overview_v2.png" alt="Care2ClaimZA-LLM Benchmark & Edge Footprint Overview" width="100%" />
+  <img src="care2claim_results_overview.png" alt="Care2ClaimZA-LLM Benchmark & Edge Footprint Overview" width="100%" />
 </p>
 
 - **Task 1 (Unseen Test, `n=14`, `MAX_LEN=1024`)**: `0.9851` ROUGE-1 | `0.9895` Semantic Similarity (`all-MiniLM-L6-v2`), vs. `0.0723` / `0.3488` Zero-Shot.
