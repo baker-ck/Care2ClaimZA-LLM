@@ -16,6 +16,10 @@
 3. **Task 2 — Claim Policy Classification**: Instruction-tuned LoRA adapter classifying claims into `In-Cover`, `Out-of-Cover`, or `Requires Pre-Auth`.
 4. **Hybrid Pipeline**: Loads the base `Gemma 3-1B` model once and hot-swaps the `"task1"` and `"task2"` LoRA adapters end-to-end.
 
+<p align="center">
+  <img src="care2claim_architecture.png" alt="Care2ClaimZA-LLM Hybrid Architecture" width="100%" />
+</p>
+
 ---
 
 ## Repository Structure
@@ -28,10 +32,11 @@ Care2ClaimZA-LLM/
 │   ├── raw/                             # Synthesized raw JSONL datasets
 │   └── splits/                          # 80/10/10 train/val/test JSONL splits
 ├── predictions/                         # Saved model predictions (JSONL)
-├── care2claim_results_overview_v2.png   # Summary benchmark & footprint chart
-├── Care2ClaimZA-LLM_datacard.pdf        # Dataset documentation
+├── care2claim_architecture.png          # Hybrid dual-adapter architecture diagram
+├── care2claim_results_overview_v2.png   # Summary benchmark & edge-footprint chart
+├── Care2ClaimZA-LLM_datacard.pdf        # Dataset governance specification
 ├── Care2ClaimZA-LLM_logo_final.png      # Project logo
-├── Care2ClaimZA-LLM.ipynb               # Full PyTorch training, baselines & demo notebook
+├── Care2ClaimLLM-ZA.ipynb               # Full PyTorch training, baselines & demo notebook
 ├── capstone-proposal-deeply-baked.pdf   # Technical capstone proposal
 ├── LICENSE                              # MIT License
 └── README.md
