@@ -76,7 +76,7 @@ Full training logs, per-class reports, and ablation outputs are available in `Ca
   - **`Gemma 3-1B` PyTorch LoRA (`r=8`)**: `46.67%` Acc (`0.4462` w-F1)
   - **`AfroXLMR-large` (550M)**: `33.33%` Acc (`0.1667` w-F1)
   - **`Gemma 3-1B` Zero-Shot**: `3.33%` Acc (`0.0556` w-F1)
-- **End-to-End Edge Footprint (`7A-Bench`)**: `1.87 GB` `bfloat16` weights (`37.56 MB` per adapter), **`1.94 GB` peak VRAM** (`1.96 GB` reserved), **`4.16 s`** end-to-end latency (fits under a `4.00 GB` edge ceiling).
+- **End-to-End Edge Footprint**: `1.87 GB` `bfloat16` weights (`37.56 MB` per adapter), **`1.94 GB` peak VRAM** (`1.96 GB` reserved), **`4.16 s`** end-to-end latency (fits under a `4.00 GB` edge ceiling).
 
 ---
 
