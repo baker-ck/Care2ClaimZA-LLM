@@ -32,7 +32,7 @@ Care2ClaimZA-LLM/
 │   └── splits/                          # 80/10/10 train/val/test JSONL splits
 ├── predictions/                         # Saved model predictions (JSONL)
 ├── care2claim_architecture-v2.png       # Consolidated dual-adapter architecture diagram
-├── care2claim_results_overview_v2.png   # Summary benchmark & edge-footprint chart
+├── care2claim_results_overview_v3.png   # Summary benchmark & edge-footprint chart
 ├── Care2ClaimZA-LLM_datacard.pdf        # Dataset governance specification
 ├── Care2ClaimZA-LLM_logo_final.png      # Project logo
 ├── Care2ClaimLLM-ZA.ipynb               # Full PyTorch training, baselines & demo notebook
@@ -65,7 +65,7 @@ pip install -r requirements.txt
 Full training logs, per-class reports, and ablation outputs are available in `Care2ClaimLLM-ZA.ipynb` and the accompanying paper.
 
 <p align="center">
-  <img src="care2claim_results_overview_v2.png" alt="Care2ClaimZA-LLM Benchmark & Edge Footprint Overview" width="100%" />
+  <img src="care2claim_results_overview_v3.png" alt="Care2ClaimZA-LLM Benchmark & Edge Footprint Overview" width="100%" />
 </p>
 
 - **Task 1 — Multi-Turn Conversational Triage (Unseen Test, `n=14`, `MAX_LEN=1024`)**:
